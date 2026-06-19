@@ -5,7 +5,7 @@ def calculate_lcm(x, y):
     return abs(x * y) // math.gcd(x, y)
 
 def main():
-    print("=== 四則演算＋最小公倍数計算プログラム ===")
+    print("=== 四則演算＋最小公倍数の計算プログラム ===")
     
     try:
         num1 = int(input("1つ目の整数を入力してください: "))
